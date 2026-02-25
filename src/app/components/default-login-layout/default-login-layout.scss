@@ -1,0 +1,85 @@
+@import "../../../color-variables.scss";
+
+main {
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .main-section {
+        gap: 8px;
+        flex-grow: 1;
+        background-color: $gray-bg;
+    }
+
+    .form-section {
+        flex-grow: 0.3;
+        padding: 0 35px;
+
+        img{
+            margin-bottom: 30px;
+        }
+    }
+
+    h2 {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 45px;
+    }
+
+    .btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        background-color: transparent;
+        gap:35px;
+
+        .divider{
+            display: flex;
+            font-size: 14px;
+            width: 100%;
+            color:$gray-bg;
+            font-weight: 400;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            text-transform: uppercase;
+
+            div{
+                flex-grow: 1;
+                height: 2px;
+                background-color: $gray-bg;
+            }
+        }
+    }
+
+    button {
+        width: 100%;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 500;
+        border: none;
+        background: transparent;
+        padding: 12px;
+        cursor:pointer;
+    }
+
+    .btn-primary {
+        background-color: $primary-color;
+        color: white;
+        box-shadow: 0px 8px 12px rgba(148.23004603385925, 64.33935597538948, 255, 0.200000000298023224);
+    }
+
+    .btn-secondary {
+        border: 1px solid $primary-color;
+        color: $primary-color;
+    }
+}
